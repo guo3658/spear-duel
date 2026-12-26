@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>长矛对决 · 创作工坊</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/editor.css" />
+  </head>
+  <body>
+    <header>
+      <img src="/mark.svg" /><strong>长矛对决</strong><em>创作工坊</em><span class="line"></span
+      ><input id="name" maxlength="28" aria-label="版本名称" /><small id="dirty">本机草稿</small>
+      <div class="grow"></div>
+      <button id="undo" title="撤销 ⌘ Z">↶</button><button id="redo" title="重做 ⇧ ⌘ Z">↷</button>
+      <button id="example">训练样例</button><button id="save">保存草稿</button
+      ><button id="versions">版本库</button><button id="build">生成版本</button
+      ><button id="play" class="gold">▶　实战试玩</button>
+    </header>
+    <main>
+      <aside>
+        <h2>资源库 <small id="num"></small></h2>
+        <nav id="tabs"></nav>
+        <input id="search" type="search" placeholder="搜索名称或编号" />
+        <div id="items"></div>
+        <section><button id="copy">＋ 复制新增</button><button id="remove">移除</button></section>
+      </aside>
+      <article>
+        <section id="drills">
+          <select id="routine" aria-label="对战片段"></select>
+          <select id="mygear" aria-label="主角武器"></select>
+          <small>对手</small
+          ><select id="opponent" aria-label="对手"></select>
+          <select id="rival" aria-label="对手武器"></select>
+          <label>间距<input id="gap" type="number" min=".88" max="6" step=".01" /></label>
+          <button id="impact" title="跳到下一个命中或格挡">接触点 ›</button>
+        </section>
+        <div id="stage">
+          <div id="back"></div>
+          <canvas id="web"></canvas><canvas id="fx"></canvas><canvas id="handles"></canvas>
+          <div class="hud">
+            <b id="caption"></b>
+            <div>
+              <button id="compare" title="定格左侧，与右侧实时预览对照">对照</button
+              ><button id="rig">握点</button><button id="front">正面</button><button id="flip">换边</button
+              ><button id="screen">手机</button>
+            </div>
+          </div>
+          <div id="tip">拖动旋转　·　滚轮推近</div>
+        </div>
+        <div id="dock">
+          <section>
+            <button id="loop" class="gold">▶</button
+            ><button id="prev" title="后退一步，慢放时按所选倍率细分">Ⅰ‹</button
+            ><button id="next" title="前进一步，慢放时按所选倍率细分">›Ⅰ</button><strong id="frame"></strong
+            ><select id="speed">
+              <option value="1">原速</option>
+              <option value=".5">0.5 ×</option>
+              <option value=".25">0.25 ×</option>
+            </select>
+            <div class="grow"></div>
+            <select id="shot" aria-label="预览机位">
+              <option value="side">双人实战</option>
+              <option value="movie">终结电影</option>
+              <option value="grip">终结 · 持械</option>
+              <option value="face">终结 · 面部</option>
+            </select>
+            <button id="lab">双人编排</button><button id="style">写实造型</button
+            ><button id="camera">跟拍</button><button id="unique">专属招式</button>
+          </section>
+          <div id="tracks"></div>
+        </div>
+      </article>
+      <aside>
+        <h2><span id="panel">属性检查器</span><button id="reset">重置选中项</button></h2>
+        <section id="sides"><button id="editA"></button><button id="editB"></button></section>
+        <nav id="tools"></nav>
+        <div id="form"></div>
+      </aside>
+    </main>
+    <footer><span id="state">正在加载资源…</span><small>本机编辑　/　60 Hz　·　2.11.6</small></footer>
+    <dialog id="modal">
+      <button id="close">关闭</button>
+      <h2>本机版本库</h2>
+      <p>载入只替换当前工作区。启用或回退将影响新打开的本机游戏，已有好友房保持原版本。</p>
+      <div id="list"></div>
+    </dialog>
+    <script src="/editor.js"></script>
+  </body>
+</html>

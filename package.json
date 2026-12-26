@@ -1,0 +1,30 @@
+{
+  "name": "spear-duel",
+  "private": true,
+  "type": "module",
+  "version": "3.0.0",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node dist/server.cjs",
+    "test": "node scripts/build.mjs && node dist/startup.cjs && node dist/ring.cjs && node dist/tempo.cjs && node dist/balance.cjs && node dist/test.cjs && node dist/motion.cjs && node dist/carry.cjs && node dist/celebration.cjs && node dist/curtain.cjs && node dist/rig.cjs && node dist/mocap.cjs && node dist/intersection.cjs && node dist/footing.cjs && node dist/expansion.cjs && node dist/gear.cjs && node dist/close.cjs && node dist/crossing.cjs && node dist/response.cjs && node dist/hands.cjs && node dist/release.cjs && node dist/body.cjs && node dist/duel.cjs && node dist/skinned.cjs && node dist/scanrig.cjs && node dist/performers.cjs && node dist/showcase.cjs && node dist/lens.cjs && node dist/sight.cjs && node dist/tactics.cjs && node dist/workshop.cjs && node dist/direction.cjs && node dist/skeleton.cjs",
+    "check": "tsc --noEmit",
+    "test:contact": "node dist/skinned.cjs --released && node dist/skinned.cjs --sweep && node dist/skinned.cjs --bodies && node dist/skinned.cjs --sweep --bodies && node dist/subframes.cjs && node dist/subframes.cjs --studio && node dist/subframes.cjs --defense && node dist/subframes.cjs --arts && node dist/subframes.cjs --links",
+    "editor": "node dist/server.cjs --editor",
+    "test:library": "node test/library.mjs",
+    "test:network": "node test/network.mjs"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^8.56.2",
+    "@babylonjs/loaders": "8.56.2",
+    "@types/node": "^22.20.8",
+    "@types/three": "0.180.0",
+    "@types/ws": "^8.18.2",
+    "esbuild": "^0.25.12",
+    "three": "0.180.0",
+    "typescript": "^5.9.3",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}
