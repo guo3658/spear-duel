@@ -28,7 +28,7 @@
 
 需要 Node.js 20 或更新版本、npm，以及支持 WebGL 的现代浏览器。
 
-1. 克隆仓库并进入目录。 `git clone https://github.com/guo3651/spear-duel.git && cd spear-duel`
+1. 克隆仓库并进入目录。 `git clone https://github.com/guo3658/spear-duel.git && cd spear-duel`
 2. 安装依赖：`npm ci`
 3. 构建：`npm run build`
 4. 仅在本机启动：`HOST=127.0.0.1 PORT=4198 npm start`
