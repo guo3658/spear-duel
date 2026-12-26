@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+    <meta name="theme-color" content="#141112" />
+    <title>长矛对决 · SPEAR DUEL</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="preload" href="/art/cover.jpg" as="image" />
+  </head>
+  <body data-page="home">
+    <div id="back"></div>
+    <div id="shade"></div>
+    <div id="embers"></div>
+    <canvas id="game"></canvas><canvas id="fx"></canvas>
+    <header>
+      <button id="backBtn" class="tool" title="返回"></button>
+      <div id="crumb"></div>
+      <nav id="tools"></nav>
+    </header>
+    <main></main>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status"></div>
+    <div id="rotate"><span>↻</span>请横屏游玩</div>
+    <script src="/game.js" defer></script>
+  </body>
+</html>
