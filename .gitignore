@@ -1,19 +1,32 @@
 node_modules/
-dist/
 coverage/
 .DS_Store
-*.log
 .env
 .env.*
-docs/
-public/game.js
-public/game.js.LEGAL.txt
-editor/editor.js
-editor/editor.js.LEGAL.txt
-studio/studio.js
-studio/studio.js.LEGAL.txt
-studio/Vivian.png
-studio/index.html
-scripts/studio.mjs
+!.env.example
+__pycache__/
+*.log
 
-node_modules
+# Engineering documents and local handoff notes
+/docs/
+/交接.md
+
+# Build output and local delivery archives
+/dist/
+/public/game.js
+/public/game.js.LEGAL.txt
+/studio/studio.js
+/studio/studio.js.LEGAL.txt
+/studio/index.html
+/scripts/studio.mjs
+/长矛对决-*.zip
+
+# Original assets and local audition material
+/originals/
+/public/art/faces.jpg
+/studio/Vivian.png
+/studio/评估-*/
+
+# Historical acceptance artifacts
+/editor/editor.js
+/editor/editor.js.LEGAL.txt
