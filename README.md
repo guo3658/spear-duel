@@ -4,7 +4,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-[简体中文](#简体中文) · [繁體中文](#繁體中文) · [English](#english) · [日本語](#日本語) · [한국어](#한국어)
+[简体中文](#简体中文) · [繁體中文](#繁體中文) · [English](#english) · [日本語](#日本語) · [한국어](#한국어) · [Français](#français) · [Español](#español)
 
 ![长矛对决游戏画面](public/art/cover.jpg)
 
@@ -585,3 +585,200 @@ npm run editor         # 워크숍 에디터 실행
 ### 라이선스
 
 프로젝트의 원본 코드는 [MIT License](LICENSE)로 공개됩니다. 타사 코드, 모델, 음성, 소재에는 각자의 라이선스와 출처 표기 조건이 적용됩니다. 사용하거나 재배포하기 전에 [타사 고지](THIRD_PARTY_NOTICES.md)와 [`LICENSES/`](LICENSES/)의 파일을 확인하세요.
+
+
+---
+
+## Français
+
+Spear Duel est un jeu de combat en 3D jouable dans le navigateur. Combinez visée, lancer, attaques au corps à corps, garde, contres, déplacements et interactions avec le terrain pour créer des ouvertures.
+
+> Version actuelle 3.0.0 · Node.js 20 ou version ultérieure requis · Compatible avec les navigateurs de bureau et les commandes tactiles
+
+### Points forts
+
+- Quatre armes interchangeables avec des portées, techniques et options défensives différentes
+- Dix personnages et cinq arènes avec obstacles, franchissement, destruction et interactions de terrain
+- Chapitres, défi sans fin, combats contre l'IA, combats entre amis, conquête du temple et entraînement
+- Lancers chargés, enchaînements au corps à corps, gardes, parades, roulades, projections et techniques spéciales
+- Les mêmes règles de combat avec clavier et souris ou avec les commandes tactiles
+- Atelier et éditeur intégrés pour inspecter les personnages, animations, armes et scènes
+
+### Modes de jeu
+
+| Mode | Description |
+| --- | --- |
+| Chapitres | Cinq chapitres. Les stages classiques se jouent en une manche et les boss en trois manches gagnantes. Le défi sans fin est débloqué après les chapitres. |
+| Défi sans fin | Enchaînez les victoires et récupérez de la vie après chaque victoire. |
+| Combat contre l'IA | Combat libre au meilleur des cinq manches contre un adversaire contrôlé par l'ordinateur. |
+| Combat entre amis | Jouez avec vos amis sur le même réseau local ou via un service de jeu accessible. |
+| Conquête du temple | Contrôlez l'anneau doré pendant 4 secondes au total ou battez votre adversaire dans le temps imparti. |
+| Entraînement | Apprenez les armes, les combos, les arènes et les timings défensifs sans modifier la progression. |
+
+### Système de combat
+
+- **Distance et corps à corps**　Visez et lancez avec la lance, l'arc ou les couteaux, puis maintenez la pression au corps à corps.
+- **Enchaînements et variantes**　Combinez les déplacements, les sauts, les entrées répétées et `J`, `K` pour accéder à différentes techniques.
+- **Défense et contre-attaque**　La garde, la parade, la roulade et l'esquive parfaite créent des occasions de riposter.
+- **Protection et échappée**　Les coups répétés déclenchent une réduction des dégâts et une protection d'échappée, ce qui impose de changer de rythme.
+- **Arènes interactives**　Détruisez les abris comme les lanternes de pierre, franchissez les obstacles et contournez votre adversaire.
+- **Rapports et replays**　Consultez les touches, les dégâts, la défense et le replay après chaque match.
+
+### Démarrage rapide
+
+#### Prérequis
+
+- Node.js 20 ou version ultérieure
+- npm
+- Un navigateur moderne compatible WebGL
+
+#### Installation et lancement
+
+```bash
+git clone https://github.com/guo3658/spear-duel.git
+cd spear-duel
+npm ci
+npm run build
+npm start
+```
+
+Le serveur écoute par défaut sur `http://127.0.0.1:4189/`. Définissez `HOST` et `PORT` pour utiliser une autre adresse ou un autre port.
+
+```bash
+HOST=127.0.0.1 PORT=4189 npm start
+```
+
+Sur macOS, vous pouvez aussi double-cliquer sur `启动长矛对决.command`.
+
+Pour les combats entre amis, connectez tous les joueurs au même service accessible et utilisez la même version du projet. Chaque joueur dispose d'une reconnexion de 10 secondes une fois par match.
+
+### Commandes
+
+| Action | Touche |
+| --- | --- |
+| Déplacement | `A` / `D` |
+| Saut | `Space` |
+| Roulade | `Shift` |
+| Viser et lancer | Maintenir le bouton gauche de la souris pour charger, puis relâcher |
+| Estoc, poussée ou attaque courte | Bouton droit de la souris ou `E` |
+| Garde | Maintenir le bouton droit avec le sabre |
+| Changer d'arme | `Q` |
+| Technique spéciale | `F` |
+| Technique directionnelle | Combiner `J` / `K` avec le déplacement, le saut ou le recul |
+
+Les entrées répétées déclenchent des variantes. Après une garde réussie, appuyez tôt sur `F` pour contre-attaquer. Sur mobile, utilisez la zone gauche pour le déplacement et la zone droite pour viser et attaquer.
+
+### Commandes de développement
+
+```bash
+npm run build          # Construire le client, le serveur et l'éditeur
+npm start              # Démarrer le serveur du jeu
+npm run check          # Vérifier les types TypeScript
+npm test               # Lancer la suite complète de régression
+npm run test:contact   # Tester les animations, contacts et collisions
+npm run test:library   # Tester la bibliothèque de ressources
+npm run test:network   # Tester le réseau
+npm run editor         # Démarrer l'éditeur de l'atelier
+```
+
+### Licence
+
+Le code original du projet est distribué sous [MIT License](LICENSE). Les codes, modèles, sons et ressources tiers conservent leurs licences et leurs obligations d'attribution. Consultez [les notices tierces](THIRD_PARTY_NOTICES.md) et les fichiers de [`LICENSES/`](LICENSES/) avant toute utilisation ou redistribution.
+
+---
+
+## Español
+
+Spear Duel es un juego de combate 3D que funciona en el navegador. Combina apuntado, lanzamientos, ataques cuerpo a cuerpo, defensa, contraataques, movimiento e interacción con el terreno para crear oportunidades.
+
+> Versión actual 3.0.0 · Requiere Node.js 20 o posterior · Compatible con navegadores de escritorio y controles táctiles
+
+### Características
+
+- Cuatro armas intercambiables con diferentes alcances, técnicas y opciones defensivas
+- Diez personajes y cinco arenas con coberturas, saltos, destrucción e interacciones del terreno
+- Capítulos, desafío sin fin, combates contra la IA, combates con amigos, conquista del templo y entrenamiento
+- Lanzamientos cargados, combos cuerpo a cuerpo, guardias, paradas, rodadas, lanzamientos al aire y técnicas especiales
+- Las mismas reglas de combate con teclado y ratón o con controles táctiles
+- Taller y editor integrados para revisar personajes, animaciones, armas y escenas
+
+### Modos de juego
+
+| Modo | Descripción |
+| --- | --- |
+| Capítulos | Cinco capítulos. Las fases normales se juegan a una ronda y las fases de jefe al mejor de tres. Completar los capítulos desbloquea el desafío sin fin. |
+| Desafío sin fin | Mantén la racha de victorias y recupera vida después de cada victoria. |
+| Combate contra la IA | Combate libre al mejor de cinco rondas contra un oponente controlado por el ordenador. |
+| Combate con amigos | Juega con tus amigos en la misma LAN o mediante un servicio de juego accesible. |
+| Conquista del templo | Controla el anillo dorado durante 4 segundos en total o derrota al rival dentro del tiempo límite. |
+| Entrenamiento | Practica armas, combos, arenas y tiempos defensivos sin afectar el progreso. |
+
+### Sistema de combate
+
+- **Distancia y cuerpo a cuerpo**　Apunta y lanza con la lanza, el arco o los cuchillos, y mantén la presión con ataques cercanos.
+- **Combos y variantes**　Combina movimiento, saltos, entradas repetidas y `J`, `K` para acceder a distintas técnicas.
+- **Defensa y contraataques**　La guardia, la parada, la rodada y la esquiva perfecta crean oportunidades para responder.
+- **Protección y escape**　Los golpes consecutivos activan reducción de daño y protección de escape, por lo que debes cambiar el ritmo.
+- **Arenas interactivas**　Destruye coberturas como los faroles de piedra, supera obstáculos y busca la espalda del rival.
+- **Informes y repeticiones**　Revisa golpes, daño, defensa y repeticiones después de cada combate.
+
+### Inicio rápido
+
+#### Requisitos
+
+- Node.js 20 o posterior
+- npm
+- Un navegador moderno con soporte para WebGL
+
+#### Instalación y ejecución
+
+```bash
+git clone https://github.com/guo3658/spear-duel.git
+cd spear-duel
+npm ci
+npm run build
+npm start
+```
+
+El servidor escucha por defecto en `http://127.0.0.1:4189/`. Define `HOST` y `PORT` para usar otra dirección o puerto.
+
+```bash
+HOST=127.0.0.1 PORT=4189 npm start
+```
+
+En macOS también puedes hacer doble clic en `启动长矛对决.command`.
+
+Para jugar con amigos, conecta a todos los jugadores al mismo servicio accesible y usa la misma versión del proyecto. Cada jugador tiene una oportunidad de reconexión de 10 segundos por partida.
+
+### Controles
+
+| Acción | Entrada |
+| --- | --- |
+| Moverse | `A` / `D` |
+| Saltar | `Space` |
+| Rodar | `Shift` |
+| Apuntar y lanzar | Mantén el botón izquierdo del ratón para cargar y suéltalo para atacar |
+| Estocada, empuje o ataque corto | Botón derecho del ratón o `E` |
+| Guardar | Mantén el botón derecho mientras usas el sable |
+| Cambiar de arma | `Q` |
+| Técnica especial | `F` |
+| Técnica direccional | Combina `J` / `K` con movimiento, salto o retroceso |
+
+Las pulsaciones repetidas activan variantes. Después de una defensa exitosa, pulsa `F` antes para contraatacar. En móvil, usa la zona izquierda para moverte y la zona derecha para apuntar y atacar.
+
+### Comandos de desarrollo
+
+```bash
+npm run build          # Construir cliente, servidor y editor
+npm start              # Iniciar el servidor del juego
+npm run check          # Comprobar los tipos de TypeScript
+npm test               # Ejecutar la suite completa de regresión
+npm run test:contact   # Probar movimiento, contactos y colisiones
+npm run test:library   # Probar la biblioteca de recursos
+npm run test:network   # Probar la red
+npm run editor         # Iniciar el editor del taller
+```
+
+### Licencia
+
+El código original del proyecto se distribuye bajo la [MIT License](LICENSE). El código, los modelos, el audio y los recursos de terceros conservan sus propias licencias y requisitos de atribución. Consulta [las notas de terceros](THIRD_PARTY_NOTICES.md) y los archivos de [`LICENSES/`](LICENSES/) antes de usar o redistribuirlos.
