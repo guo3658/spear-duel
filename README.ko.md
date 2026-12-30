@@ -3,8 +3,13 @@
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![CI](https://github.com/guo3658/spear-duel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/guo3658/spear-duel/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/guo3658/spear-duel?display_name=tag&sort=semver)](https://github.com/guo3658/spear-duel/releases/latest)
+[![GitHub stars](https://img.shields.io/github/stars/guo3658/spear-duel?style=flat)](https://github.com/guo3658/spear-duel/stargazers)
 
 [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Español](README.es.md)
+
+[프로젝트 홈](https://github.com/guo3658/spear-duel) · [최신 릴리스](https://github.com/guo3658/spear-duel/releases/latest) · [이슈](https://github.com/guo3658/spear-duel/issues) · [기여하기](CONTRIBUTING.md)
 
 ![长矛对决游戏画面](public/art/cover.jpg)
 
@@ -13,6 +18,10 @@
 Spear Duel은 브라우저에서 실행되는 3D 창 대결 게임입니다. 조준, 투척, 근접 공격, 방어, 반격, 이동과 지형을 활용해 승리할 기회를 만듭니다.
 
 > 현재 버전 3.0.0　·　Node.js 20 이상 필요　·　데스크톱 브라우저와 모바일 조작 지원
+
+## 문서 안내
+
+[빠른 시작](#빠른-시작) · [게임 모드](#게임-모드) · [조작](#조작) · [개발 명령](#개발-명령) · [커뮤니티 문서](#커뮤니티-문서) · [보안 정책](SECURITY.md) · [변경 기록](CHANGELOG.md) · [Releases](https://github.com/guo3658/spear-duel/releases)
 
 ## 주요 특징
 

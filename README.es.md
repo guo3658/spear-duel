@@ -3,8 +3,13 @@
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![CI](https://github.com/guo3658/spear-duel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/guo3658/spear-duel/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/guo3658/spear-duel?display_name=tag&sort=semver)](https://github.com/guo3658/spear-duel/releases/latest)
+[![GitHub stars](https://img.shields.io/github/stars/guo3658/spear-duel?style=flat)](https://github.com/guo3658/spear-duel/stargazers)
 
 [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Español](README.es.md)
+
+[Página del proyecto](https://github.com/guo3658/spear-duel) · [Última versión](https://github.com/guo3658/spear-duel/releases/latest) · [Issues](https://github.com/guo3658/spear-duel/issues) · [Contribuir](CONTRIBUTING.md)
 
 ![长矛对决游戏画面](public/art/cover.jpg)
 
@@ -13,6 +18,10 @@
 Spear Duel es un juego de combate 3D que funciona en el navegador. Combina apuntado, lanzamientos, ataques cuerpo a cuerpo, defensa, contraataques, movimiento e interacción con el terreno para crear oportunidades.
 
 > Versión actual 3.0.0 · Requiere Node.js 20 o posterior · Compatible con navegadores de escritorio y controles táctiles
+
+## Navegación de la documentación
+
+[Inicio rápido](#inicio-rápido) · [Modos de juego](#modos-de-juego) · [Controles](#controles) · [Comandos de desarrollo](#comandos-de-desarrollo) · [Recursos de la comunidad](#recursos-de-la-comunidad) · [Seguridad](SECURITY.md) · [Registro de cambios](CHANGELOG.md) · [Releases](https://github.com/guo3658/spear-duel/releases)
 
 ## Características
 

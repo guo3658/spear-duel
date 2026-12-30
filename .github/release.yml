@@ -1,0 +1,22 @@
+changelog:
+  categories:
+    - title: Gameplay and features
+      labels:
+        - feature
+        - enhancement
+        - gameplay
+    - title: Bug fixes
+      labels:
+        - bug
+        - fix
+    - title: Documentation and maintenance
+      labels:
+        - documentation
+        - ci
+        - chore
+    - title: Other changes
+      labels:
+        - '*'
+      exclude:
+        labels:
+          - skip-changelog

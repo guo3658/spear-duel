@@ -3,8 +3,13 @@
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![CI](https://github.com/guo3658/spear-duel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/guo3658/spear-duel/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/guo3658/spear-duel?display_name=tag&sort=semver)](https://github.com/guo3658/spear-duel/releases/latest)
+[![GitHub stars](https://img.shields.io/github/stars/guo3658/spear-duel?style=flat)](https://github.com/guo3658/spear-duel/stargazers)
 
 [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Español](README.es.md)
+
+[プロジェクトホーム](https://github.com/guo3658/spear-duel) · [最新リリース](https://github.com/guo3658/spear-duel/releases/latest) · [Issue](https://github.com/guo3658/spear-duel/issues) · [コントリビューション](CONTRIBUTING.md)
 
 ![长矛对决游戏画面](public/art/cover.jpg)
 
@@ -13,6 +18,10 @@
 Spear Duel は、ブラウザで遊べる 3D の槍対戦ゲームです。照準、投擲、近接攻撃、ガード、カウンター、移動、地形を組み合わせて勝機を作ります。
 
 > 現在のバージョン 3.0.0　·　Node.js 20 以降が必要　·　デスクトップブラウザとモバイル操作に対応
+
+## ドキュメント案内
+
+[クイックスタート](#クイックスタート) · [ゲームモード](#ゲームモード) · [操作](#操作) · [開発コマンド](#開発コマンド) · [コミュニティ資料](#コミュニティ資料) · [セキュリティ](SECURITY.md) · [変更履歴](CHANGELOG.md) · [Releases](https://github.com/guo3658/spear-duel/releases)
 
 ## 特徴
 

@@ -3,8 +3,13 @@
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![CI](https://github.com/guo3658/spear-duel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/guo3658/spear-duel/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/guo3658/spear-duel?display_name=tag&sort=semver)](https://github.com/guo3658/spear-duel/releases/latest)
+[![GitHub stars](https://img.shields.io/github/stars/guo3658/spear-duel?style=flat)](https://github.com/guo3658/spear-duel/stargazers)
 
 [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Español](README.es.md)
+
+[项目主页](https://github.com/guo3658/spear-duel) · [最新版本](https://github.com/guo3658/spear-duel/releases/latest) · [问题反馈](https://github.com/guo3658/spear-duel/issues) · [参与贡献](CONTRIBUTING.md)
 
 ![长矛对决游戏画面](public/art/cover.jpg)
 
@@ -13,6 +18,10 @@
 一款基于浏览器的 3D 长矛对战游戏。玩家需要在瞄准、投掷、近战、格挡和反击之间快速决策，在不同地形中寻找胜机。
 
 > 当前版本 3.0.0　·　需要 Node.js 20 或更高版本　·　支持桌面浏览器与移动端操作
+
+## 文档导航
+
+[快速开始](#快速开始) · [游戏模式](#游戏模式) · [操作](#操作) · [开发命令](#开发命令) · [参与贡献](#参与贡献) · [安全策略](SECURITY.md) · [变更记录](CHANGELOG.md) · [Releases](https://github.com/guo3658/spear-duel/releases)
 
 ## 项目亮点
 
