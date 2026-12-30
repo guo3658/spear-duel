@@ -25,14 +25,14 @@ Spear Duel es un juego de combate 3D que funciona en el navegador. Combina apunt
 
 ## Modos de juego
 
-| Modo | Descripción |
-| --- | --- |
-| Capítulos | Cinco capítulos. Las fases normales se juegan a una ronda y las fases de jefe al mejor de tres. Completar los capítulos desbloquea el desafío sin fin. |
-| Desafío sin fin | Mantén la racha de victorias y recupera vida después de cada victoria. |
-| Combate contra la IA | Combate libre al mejor de cinco rondas contra un oponente controlado por el ordenador. |
-| Combate con amigos | Juega con tus amigos en la misma LAN o mediante un servicio de juego accesible. |
-| Conquista del templo | Controla el anillo dorado durante 4 segundos en total o derrota al rival dentro del tiempo límite. |
-| Entrenamiento | Practica armas, combos, arenas y tiempos defensivos sin afectar el progreso. |
+| Modo                 | Descripción                                                                                                                                            |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Capítulos            | Cinco capítulos. Las fases normales se juegan a una ronda y las fases de jefe al mejor de tres. Completar los capítulos desbloquea el desafío sin fin. |
+| Desafío sin fin      | Mantén la racha de victorias y recupera vida después de cada victoria.                                                                                 |
+| Combate contra la IA | Combate libre al mejor de cinco rondas contra un oponente controlado por el ordenador.                                                                 |
+| Combate con amigos   | Juega con tus amigos en la misma LAN o mediante un servicio de juego accesible.                                                                        |
+| Conquista del templo | Controla el anillo dorado durante 4 segundos en total o derrota al rival dentro del tiempo límite.                                                     |
+| Entrenamiento        | Practica armas, combos, arenas y tiempos defensivos sin afectar el progreso.                                                                           |
 
 ## Sistema de combate
 
@@ -73,17 +73,17 @@ Para jugar con amigos, conecta a todos los jugadores al mismo servicio accesible
 
 ## Controles
 
-| Acción | Entrada |
-| --- | --- |
-| Moverse | `A` / `D` |
-| Saltar | `Space` |
-| Rodar | `Shift` |
-| Apuntar y lanzar | Mantén el botón izquierdo del ratón para cargar y suéltalo para atacar |
-| Estocada, empuje o ataque corto | Botón derecho del ratón o `E` |
-| Guardar | Mantén el botón derecho mientras usas el sable |
-| Cambiar de arma | `Q` |
-| Técnica especial | `F` |
-| Técnica direccional | Combina `J` / `K` con movimiento, salto o retroceso |
+| Acción                          | Entrada                                                                |
+| ------------------------------- | ---------------------------------------------------------------------- |
+| Moverse                         | `A` / `D`                                                              |
+| Saltar                          | `Space`                                                                |
+| Rodar                           | `Shift`                                                                |
+| Apuntar y lanzar                | Mantén el botón izquierdo del ratón para cargar y suéltalo para atacar |
+| Estocada, empuje o ataque corto | Botón derecho del ratón o `E`                                          |
+| Guardar                         | Mantén el botón derecho mientras usas el sable                         |
+| Cambiar de arma                 | `Q`                                                                    |
+| Técnica especial                | `F`                                                                    |
+| Técnica direccional             | Combina `J` / `K` con movimiento, salto o retroceso                    |
 
 Las pulsaciones repetidas activan variantes. Después de una defensa exitosa, pulsa `F` antes para contraatacar. En móvil, usa la zona izquierda para moverte y la zona derecha para apuntar y atacar.
 
@@ -99,6 +99,13 @@ npm run test:library   # Probar la biblioteca de recursos
 npm run test:network   # Probar la red
 npm run editor         # Iniciar el editor del taller
 ```
+
+## Recursos de la comunidad
+
+- [Guía de contribución](CONTRIBUTING.md)
+- [Política de seguridad](SECURITY.md)
+- [Código de conducta](CODE_OF_CONDUCT.md)
+- [Registro de cambios](CHANGELOG.md)
 
 ## Licencia
 

@@ -25,14 +25,14 @@ Spear Duel is a browser-based 3D combat game built around ranged throws, melee a
 
 ## Game Modes
 
-| Mode | Description |
-| --- | --- |
-| Story Chapters | Five chapters. Standard stages are single-round fights, while boss stages use best-of-three matches. Completing the chapters unlocks Endless Challenge. |
-| Endless Challenge | Keep winning consecutive matches and recover health after each victory. |
-| AI Match | A free five-round match against a computer opponent. |
-| Friend Match | Play with friends through the same LAN or a reachable game service. |
-| Temple Capture | Hold the golden ring for a total of 4 seconds or defeat the opponent in a timed match. |
-| Practice | Learn weapons, combos, maps, and defensive timing without affecting campaign progress. |
+| Mode              | Description                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Story Chapters    | Five chapters. Standard stages are single-round fights, while boss stages use best-of-three matches. Completing the chapters unlocks Endless Challenge. |
+| Endless Challenge | Keep winning consecutive matches and recover health after each victory.                                                                                 |
+| AI Match          | A free five-round match against a computer opponent.                                                                                                    |
+| Friend Match      | Play with friends through the same LAN or a reachable game service.                                                                                     |
+| Temple Capture    | Hold the golden ring for a total of 4 seconds or defeat the opponent in a timed match.                                                                  |
+| Practice          | Learn weapons, combos, maps, and defensive timing without affecting campaign progress.                                                                  |
 
 ## Combat System
 
@@ -77,17 +77,17 @@ Connect all players to the same reachable service and use the same project versi
 
 ## Desktop
 
-| Action | Input |
-| --- | --- |
-| Move | `A` / `D` |
-| Jump | `Space` |
-| Roll | `Shift` |
-| Aim and throw | Hold the left mouse button to charge, then release to attack |
-| Thrust, shove, or short strike | Right mouse button or `E` |
-| Guard | Hold the right mouse button while using the saber |
-| Switch weapon | `Q` |
-| Special technique | `F` |
-| Directional move | `J` / `K` combined with movement, jumping, or retreating |
+| Action                         | Input                                                        |
+| ------------------------------ | ------------------------------------------------------------ |
+| Move                           | `A` / `D`                                                    |
+| Jump                           | `Space`                                                      |
+| Roll                           | `Shift`                                                      |
+| Aim and throw                  | Hold the left mouse button to charge, then release to attack |
+| Thrust, shove, or short strike | Right mouse button or `E`                                    |
+| Guard                          | Hold the right mouse button while using the saber            |
+| Switch weapon                  | `Q`                                                          |
+| Special technique              | `F`                                                          |
+| Directional move               | `J` / `K` combined with movement, jumping, or retreating     |
 
 Repeated taps can trigger move variations. After a successful guard, press `F` early to counter.
 
@@ -112,22 +112,29 @@ The full suite checks characters, motions, weapons, arenas, combat, replays, and
 
 ## Project Structure
 
-| Path | Description |
-| --- | --- |
-| `src/` | Game logic, combat systems, characters, arenas, and server source |
-| `public/` | Game pages, styles, audio, character models, and scene assets |
-| `scripts/` | Build scripts, asset tools, and test entry points |
-| `editor/` | Editor frontend assets |
-| `studio/` | Workshop UI and tool assets |
-| `test/` | Standalone and networking tests |
-| `LICENSES/` | Licenses for third-party components and assets |
-| `THIRD_PARTY_NOTICES.md` | Source notices for third-party code, models, and assets |
+| Path                     | Description                                                       |
+| ------------------------ | ----------------------------------------------------------------- |
+| `src/`                   | Game logic, combat systems, characters, arenas, and server source |
+| `public/`                | Game pages, styles, audio, character models, and scene assets     |
+| `scripts/`               | Build scripts, asset tools, and test entry points                 |
+| `editor/`                | Editor frontend assets                                            |
+| `studio/`                | Workshop UI and tool assets                                       |
+| `test/`                  | Standalone and networking tests                                   |
+| `LICENSES/`              | Licenses for third-party components and assets                    |
+| `THIRD_PARTY_NOTICES.md` | Source notices for third-party code, models, and assets           |
 
 ## Contributing
 
 Issues and improvement proposals are welcome. Include your operating system, browser, Node.js version, reproduction steps, and expected result when reporting a problem.
 
 For a Pull Request, describe the purpose of the change, the commands you ran, and the game modes it may affect. Include source and license information for third-party code, models, audio, or images.
+
+## Community
+
+- [Contributing](CONTRIBUTING.md)
+- [Security Policy](SECURITY.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Changelog](CHANGELOG.md)
 
 ## License
 

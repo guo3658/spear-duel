@@ -25,14 +25,14 @@ Spear Duel est un jeu de combat en 3D jouable dans le navigateur. Combinez visé
 
 ## Modes de jeu
 
-| Mode | Description |
-| --- | --- |
-| Chapitres | Cinq chapitres. Les stages classiques se jouent en une manche et les boss en trois manches gagnantes. Le défi sans fin est débloqué après les chapitres. |
-| Défi sans fin | Enchaînez les victoires et récupérez de la vie après chaque victoire. |
-| Combat contre l'IA | Combat libre au meilleur des cinq manches contre un adversaire contrôlé par l'ordinateur. |
-| Combat entre amis | Jouez avec vos amis sur le même réseau local ou via un service de jeu accessible. |
-| Conquête du temple | Contrôlez l'anneau doré pendant 4 secondes au total ou battez votre adversaire dans le temps imparti. |
-| Entraînement | Apprenez les armes, les combos, les arènes et les timings défensifs sans modifier la progression. |
+| Mode               | Description                                                                                                                                              |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Chapitres          | Cinq chapitres. Les stages classiques se jouent en une manche et les boss en trois manches gagnantes. Le défi sans fin est débloqué après les chapitres. |
+| Défi sans fin      | Enchaînez les victoires et récupérez de la vie après chaque victoire.                                                                                    |
+| Combat contre l'IA | Combat libre au meilleur des cinq manches contre un adversaire contrôlé par l'ordinateur.                                                                |
+| Combat entre amis  | Jouez avec vos amis sur le même réseau local ou via un service de jeu accessible.                                                                        |
+| Conquête du temple | Contrôlez l'anneau doré pendant 4 secondes au total ou battez votre adversaire dans le temps imparti.                                                    |
+| Entraînement       | Apprenez les armes, les combos, les arènes et les timings défensifs sans modifier la progression.                                                        |
 
 ## Système de combat
 
@@ -73,17 +73,17 @@ Pour les combats entre amis, connectez tous les joueurs au même service accessi
 
 ## Commandes
 
-| Action | Touche |
-| --- | --- |
-| Déplacement | `A` / `D` |
-| Saut | `Space` |
-| Roulade | `Shift` |
-| Viser et lancer | Maintenir le bouton gauche de la souris pour charger, puis relâcher |
-| Estoc, poussée ou attaque courte | Bouton droit de la souris ou `E` |
-| Garde | Maintenir le bouton droit avec le sabre |
-| Changer d'arme | `Q` |
-| Technique spéciale | `F` |
-| Technique directionnelle | Combiner `J` / `K` avec le déplacement, le saut ou le recul |
+| Action                           | Touche                                                              |
+| -------------------------------- | ------------------------------------------------------------------- |
+| Déplacement                      | `A` / `D`                                                           |
+| Saut                             | `Space`                                                             |
+| Roulade                          | `Shift`                                                             |
+| Viser et lancer                  | Maintenir le bouton gauche de la souris pour charger, puis relâcher |
+| Estoc, poussée ou attaque courte | Bouton droit de la souris ou `E`                                    |
+| Garde                            | Maintenir le bouton droit avec le sabre                             |
+| Changer d'arme                   | `Q`                                                                 |
+| Technique spéciale               | `F`                                                                 |
+| Technique directionnelle         | Combiner `J` / `K` avec le déplacement, le saut ou le recul         |
 
 Les entrées répétées déclenchent des variantes. Après une garde réussie, appuyez tôt sur `F` pour contre-attaquer. Sur mobile, utilisez la zone gauche pour le déplacement et la zone droite pour viser et attaquer.
 
@@ -99,6 +99,13 @@ npm run test:library   # Tester la bibliothèque de ressources
 npm run test:network   # Tester le réseau
 npm run editor         # Démarrer l'éditeur de l'atelier
 ```
+
+## Ressources communautaires
+
+- [Guide de contribution](CONTRIBUTING.md)
+- [Politique de sécurité](SECURITY.md)
+- [Code de conduite](CODE_OF_CONDUCT.md)
+- [Journal des modifications](CHANGELOG.md)
 
 ## Licence
 
